@@ -1,13 +1,24 @@
 The following are the currently available service endpoints that typically the CSIS is using for accessing data (from the DataPackage resources) or perform calculations carried out by external services (i.e., EMIKAT)
 
+* Metadata Catalogue (CKAN):
+  * https://ckan.myclimateservice.eu
 
-* ATOS Geoserver Instance (hosts datasets referring to European land use and cities): 
-  * WFS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WFS
-  * WMS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WMS
+* Geoserver instances
+  * ATOS (hosts datasets referring to European land use and cities): 
+    * WFS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WFS
+    * WMS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WMS
+  
+  * Meteogrid (hosts datasets referring to European wide hazard indexes and population exposure)
+    * WCS: https://clarity.meteogrid.com/geoserver/wcs?SERVICE=WCS&VERSION=2.0.1
+    * WMS: https://clarity.meteogrid.com/geoserver/wms?SERVICE=WMS
 
-* Meteogrid Geoserver Instance (hosts datasets referring to European wide hazard indexes and population vulnerability)
-  * WCS: https://clarity.meteogrid.com/geoserver/wcs?SERVICE=WCS&VERSION=2.0.1
-  * WMS: https://clarity.meteogrid.com/geoserver/wms?SERVICE=WMS
+* Hazard Index Lookup Service
+  * REST API (Meteogrid legacy service): ??????
 
-* Meteogrid Hazard Index Lookup service
-  * REST API (legacy service): 
+* Hazard Event Lookup Service
+  * REST API (AIT's EMIKAT legacy service, returns data in CSV format): https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/view.2813/table/csv?rownum=1000&filter=HAZARD_EVENT=HW.6d_34C
+  * WFS:
+  * WMS: https://service.emikat.at/geoserver/clarity/wms?service=WMS&version=1.1.0&request=GetMap&layers=clarity:view.2813&styles=DamageLevel1Q&bbox=4650500.0,1942000.0,4713000.0,1995500.0&width=768&height=657&srs=EPSG:3035&format=image/gif&cql_filter=HAZARD_EVENT='HW.6d_34C'
+
+* Impact Calculation Service (damage level functions)
+  * REST API (AIT's EMIKAT legacy service, returns data in CSV format): 
