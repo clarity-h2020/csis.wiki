@@ -13,7 +13,7 @@ The following are the currently available service endpoints that typically the C
     * WMS: https://clarity.meteogrid.com/geoserver/ows?service=wms&version=1.3.0&request=GetCapabilities
 
 * Hazard Index Lookup Service
-  * REST API (Meteogrid legacy service): ??????
+  * REST API (Meteogrid legacy service): https://clarity.meteogrid.com/api/
 
 * Hazard Event Lookup Service
   * REST API (AIT's EMIKAT legacy service, returns data in CSV format): https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/view.2813/table/csv?rownum=1000&filter=HAZARD_EVENT=HW.6d_34C
