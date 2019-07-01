@@ -9,8 +9,8 @@ The following are the currently available service endpoints that typically the C
     * WMS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WMS
   
   * Meteogrid (hosts datasets referring to European wide hazard indexes and population exposure)
-    * WCS: https://clarity.meteogrid.com/geoserver/wcs?SERVICE=WCS&VERSION=2.0.1
-    * WMS: https://clarity.meteogrid.com/geoserver/wms?SERVICE=WMS
+    * WCS: https://clarity.meteogrid.com/geoserver/ows?service=WCS&version=2.0.1&request=GetCapabilities
+    * WMS: https://clarity.meteogrid.com/geoserver/ows?service=wms&version=1.3.0&request=GetCapabilities
 
 * Hazard Index Lookup Service
   * REST API (Meteogrid legacy service): ??????
