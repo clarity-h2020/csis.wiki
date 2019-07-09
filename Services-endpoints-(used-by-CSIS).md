@@ -20,5 +20,10 @@ The following are the currently available service endpoints that typically the C
   * WFS:
   * WMS: https://service.emikat.at/geoserver/clarity/wms?service=WMS&version=1.1.0&request=GetMap&layers=clarity:view.2813&styles=DamageLevel1Q&bbox=4650500.0,1942000.0,4713000.0,1995500.0&width=768&height=657&srs=EPSG:3035&format=image/gif&cql_filter=HAZARD_EVENT='HW.6d_34C'
 
+* Exposure data (Population) calculated from EMIKAT:
+  * REST API: https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/tab.CLY_EL_POPULATION_FAKE.2016/table/data?rownum=1000
+or: https://service.emikat.at/EmiKatTst/api/scenarios/$emikatId/feature/tab.CLY_EL_POPULATION_FAKE.2016/table/data
+
+
 * Impact Calculation Service (damage level functions)
   * REST API (AIT's EMIKAT legacy service, returns data in CSV format): 
