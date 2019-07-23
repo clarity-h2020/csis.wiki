@@ -1,3 +1,8 @@
+Follow the link below for a list of all service paths defined through dp_reference in CSIS:
+  * https://csis.myclimateservice.eu/maintenance/references?field_reference_type_value=All
+
+***
+
 The following are the currently available service endpoints that typically the CSIS is using for accessing data (from the DataPackage resources) or perform calculations carried out by external services (i.e., EMIKAT)
 
 * Metadata Catalogue (CKAN):
@@ -34,6 +39,5 @@ The following are the currently available service endpoints that typically the C
 * Impact Calculation Service (damage level functions)
   * REST API (AIT's EMIKAT legacy service, returns data in CSV format): 
 
-* Paths defined for all dp_references in CSIS
-  * https://csis.myclimateservice.eu/maintenance/references?field_reference_type_value=All
+
 
