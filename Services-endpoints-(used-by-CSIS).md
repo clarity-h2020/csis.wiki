@@ -33,3 +33,7 @@ The following are the currently available service endpoints that typically the C
 
 * Impact Calculation Service (damage level functions)
   * REST API (AIT's EMIKAT legacy service, returns data in CSV format): 
+
+* Paths defined for all dp_references in CSIS
+  * https://csis.myclimateservice.eu/maintenance/references?field_reference_type_value=All
+
