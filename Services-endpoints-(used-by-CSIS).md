@@ -1,5 +1,6 @@
-Follow the link below for a list of all service paths defined through dp_reference in CSIS:
-  * https://csis.myclimateservice.eu/maintenance/references?field_reference_type_value=All
+Follow the links below for a list of all service paths that are used in data pacakges:
+* https://csis.myclimateservice.eu/maintenance/resources/paths
+* https://csis.myclimateservice.eu/maintenance/resources/paths2
 
 ***
 
