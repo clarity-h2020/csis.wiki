@@ -73,7 +73,7 @@ The color schemas (STYLE colors) are currently fixed but not optimized !!!!
   * or WMS: https://service.emikat.at/geoserver/clarity/wms?service=WMS&version=1.1.0&request=GetMap&layers=clarity%3Aview.2975&bbox=4672000.0%2C1979500.0%2C4687500.0%2C1988000.0&width=768&height=421&srs=EPSG%3A3035&format=image%2Fgif&CQL_FILTER=PROJECT%3DBASELINE%20and%20PERIOD=%27Baseline%27%20AND%20RCP=%27Baseline%27%20AND%20FREQUENCE=%27Rare%27%20AND%20SZ_ID=2846&styles=T_A
 
   * In this link you can adapt the follwing parameters:
-PROJECT=BASELINE ... (for future selection of an alternative ADAPTATION variants)
+    PROJECT=BASELINE ... (for future selection of an alternative ADAPTATION variants)
 PERIOD='Baseline' ... (Alternatives are: '20110101-20401231', '20410101-20701231' and '20710101-21001231')
 RCP='Baseline' ... (Alternatives are: 'rcp26', 'rcp45' and 'rcp85')
 FREQUENCE='Rare' ... (Alternatives are: 'Occassional' or 'Frequent')
