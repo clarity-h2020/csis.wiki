@@ -6,25 +6,25 @@ Follow the links below for a list of all service paths that are used in data pac
 
 The following are the currently available service endpoints that typically the CSIS is using for accessing data (from the DataPackage resources) or perform calculations carried out by external services (i.e., EMIKAT)
 
-* Metadata Catalogue (CKAN):
+# Metadata Catalogue (CKAN):
   * https://ckan.myclimateservice.eu
 
-* Geoserver instances
-  * ATOS (hosts datasets referring to European land use and cities): 
+# Geoserver instances
+## ATOS (hosts datasets referring to European land use and cities): 
     * WFS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WFS
     * WMS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WMS
   
-  * Meteogrid (hosts datasets referring to European wide hazard indexes and population exposure)
+## Meteogrid (hosts datasets referring to European wide hazard indexes and population exposure)
     * WCS: https://clarity.meteogrid.com/geoserver/ows?service=WCS&version=2.0.1&request=GetCapabilities
     * WMS: https://clarity.meteogrid.com/geoserver/ows?service=wms&version=1.3.0&request=GetCapabilities
 
-* Hazard Index Lookup Service
+# Hazard Index Lookup Service
   * REST API (Meteogrid legacy service): https://clarity.meteogrid.com/api/
 
-* Hazard Event Lookup Service - Displace all Events typically for Study Area
+# Hazard Event Lookup Service - Displace all Events typically for Study Area
   * REST API (AIT's EMIKAT legacy service, returns data in JSON format, replace 2846 by $emikatId): https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/tab.CLY_HAZARD_EVENTS_STUDY.2036/table/data
 
-* Exposure data (Population) calculated from EMIKAT:
+# Exposure data (Population) calculated from EMIKAT:
   * EMIKAT REST: (replace 2846 by $emikatId) https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/tab.CLY_EL_POPULATION_INTERPOLATED.2016/table/data?rownum=1000
 
   * or EMIKAT GeoJSON: https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/tab.CLY_EL_POPULATION_INTERPOLATED.2016/table/geojson?rownum=1000
@@ -35,7 +35,7 @@ The following are the currently available service endpoints that typically the C
 
   * A WCS endpoint is not available.
 
-* Local Effects or Heatwaves - displays Mean Radiation Temperatur, UTCI and Aparent Temperature for each Scenario, Time period, typical Events and for each Adaptation Project:
+# Local Effects or Heatwaves - displays Mean Radiation Temperatur, UTCI and Aparent Temperature for each Scenario, Time period, typical Events and for each Adaptation Project:
 
   * EMIKAT REST: (replace 2846 by $emikatId) https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/view.2974/table/data?rownum=1000&filter=PROJECT%3D'BASELINE'&filter=PERIOD%3D'Baseline'&filter=RCP%3D'Baseline'&filter=FREQUENCE%3D'Rare'&filter=SZ_ID%3D2846
 
@@ -59,7 +59,7 @@ The following are the currently available service endpoints that typically the C
 
 >     The color schemas (STYLE colors) are currently fixed but not optimized !!!!
 
-* Impact Calculation Service (Mortality)  for each Scenario, Time period, typical Events and for each Adaptation Project:
+# Impact Calculation Service (Mortality)  for each Scenario, Time period, typical Events and for each Adaptation Project:
 
   * EMIKAT REST: (replace 2846 by $emikatId) https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/view.2975/table/data?rownum=1000&filter=PROJECT%3D'BASELINE'&filter=PERIOD%3D'Baseline'&filter=RCP%3D'Baseline'&filter=FREQUENCE%3D'Rare'&filter=SZ_ID%3D2846
 
