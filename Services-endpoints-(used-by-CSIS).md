@@ -42,6 +42,7 @@ This service is needed for EE Steps in advanced screening studies.
 This service is needed for HC-**LE** Steps in advanced screening studies.
 
   * EMIKAT REST: (replace 2846 by $emikatId) https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/view.2974/table/data?rownum=1000&filter=PROJECT%3D'BASELINE'&filter=PERIOD%3D'Baseline'&filter=RCP%3D'Baseline'&filter=FREQUENCE%3D'Rare'&filter=SZ_ID%3D2846
+
 NEW: 
 https://service.emikat.at/EmiKatTst/api/scenarios/2846/feature/view.2974/table/csv?rownum=1000&filter=PROJECT%3D${study_variant}&filter=PERIOD%3D${time_period}&filter=RCP%3D${emissions_scenario}&filter=FREQUENCE%3D${event_frequency}&filter=SZ_ID%3D$emikat_id
 
