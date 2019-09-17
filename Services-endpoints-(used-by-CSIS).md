@@ -42,7 +42,7 @@ This service is needed for EE Steps in advanced screening studies.
 This service is needed for HC-**LE** Steps in advanced screening studies.
 
   * EMIKAT REST: (replace ${emikat_id} by 2846) 
-https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2974/table/data?rownum=1000&filter=STUDY_VARIANT%3D${study_variant}&filter=TIME_PERIOD%3D${time_period}&filter=EMISSIONS_SCENARIO%3D${emissions_scenario}&filter=EVENT_FREQUENCE%3D${event_frequency}&filter=SZ_ID%3D${emikat_id}
+https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2974/table/data?rownum=1000&filter=STUDY_VARIANT%3D${study_variant}&filter=TIME_PERIOD%3D${time_period}&filter=EMISSIONS_SCENARIO%3D${emissions_scenario}&filter=EVENT_FREQUENCY%3D${event_frequency}&filter=SZ_ID%3D${emikat_id}
 
   * or EMIKAT GeoJSON: https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2974/table/geojson?rownum=1000&filter=STUDY_VARIANT%3D${study_variant}&filter=TIME_PERIOD%3D${time_period}&filter=EMISSIONS_SCENARIO%3D${emissions_scenario}&filter=EVENT_FREQUENCY%3D${event_frequency}&filter=SZ_ID%3D${emikat_id}
 
