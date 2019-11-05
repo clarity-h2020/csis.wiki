@@ -21,11 +21,13 @@ The following are the currently available service endpoints that typically the C
 # Hazard Index Lookup Service
   * REST API (Meteogrid legacy service): https://clarity.meteogrid.com/api/
 
-# [Hazard Event Lookup Service](https://github.com/clarity-h2020/emikat/issues/11) - Displace all Events typically for Study Area
+# EMIKAT APIs
+
+## [Hazard Event Lookup Service](https://github.com/clarity-h2020/emikat/issues/11) - Displace all Events typically for Study Area
 This service is needed for HC Steps in advanced screening studies.
   * REST API (AIT's EMIKAT legacy service, returns data in JSON format, replace ${emikat_id} by 2846): https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/tab.CLY_HAZARD_EVENTS_STUDY.2036/table/data
 
-# [Exposure data (Population)](https://github.com/clarity-h2020/emikat/issues/10) calculated from EMIKAT:
+## [Exposure data (Population)](https://github.com/clarity-h2020/emikat/issues/10) calculated from EMIKAT:
 This service is needed for EE Steps in advanced screening studies.
   * EMIKAT REST: (replace ${emikat_id} by 2846) https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/tab.CLY_EL_POPULATION_INTERPOLATED.2016/table/data?rownum=1000
 
@@ -37,7 +39,7 @@ This service is needed for EE Steps in advanced screening studies.
 
   * A WCS endpoint is not available.
 
-# [Local Effects or Heatwaves](https://github.com/clarity-h2020/emikat/issues/12) - displays Mean Radiation Temperature, UTCI and Aparent Temperature for each Scenario, Time period, typical Events and for each Adaptation Project:
+## [Local Effects or Heatwaves](https://github.com/clarity-h2020/emikat/issues/12) - displays Mean Radiation Temperature, UTCI and Aparent Temperature for each Scenario, Time period, typical Events and for each Adaptation Project:
 
 This service is needed for HC-**LE** Steps in advanced screening studies.
 
@@ -65,7 +67,7 @@ https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2974
 
 >     The color schemas (STYLE colors) are currently fixed but not optimized !!!!
 
-# [Impact Calculation Service (Mortality)](https://github.com/clarity-h2020/emikat/issues/9) for each Scenario, Time period, typical Events and for each Adaptation Project:
+## [Impact Calculation Service (Mortality)](https://github.com/clarity-h2020/emikat/issues/9) for each Scenario, Time period, typical Events and for each Adaptation Project:
 
   * EMIKAT REST: (replace ${emikat_id} by 2846 for testing) https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2975/table/data?rownum=1000&filter=STUDY_VARIANT%3D’${study_variant}’&filter=TIME_PERIOD%3D’${time_period}’&filter=EMISSIONS_SCENARIO%3D’${emissions_scenario}’&filter=EVENT_FREQUENCY%3D’${event_frequency}’&filter=SZ_ID%3D${emikat_id}
   * or EMIKAT GeoJSON: https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2975/table/geojson?rownum=1000&filter=STUDY_VARIANT%3D’${study_variant}’&filter=TIME_PERIOD%3D’${time_period}’&filter=EMISSIONS_SCENARIO%3D’${emissions_scenario}’&filter=EVENT_FREQUENCY%3D’${event_frequency}’&filter=SZ_ID%3D${emikat_id}
