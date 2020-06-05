@@ -11,7 +11,7 @@ The following are the currently available service endpoints that typically the C
 
 # Geoserver instances (ATOS)
 ## Datasets referring to European land use and cities: 
-    * WFS: https://geoserver.myclimateservice.eu/geoserver/clarity/owsservice=WFS&version=2.0.1&request=GetCapabilities
+    * WFS: https://geoserver.myclimateservice.eu/geoserver/clarity/ows?service=WFS&version=2.0.1&request=GetCapabilities
     * WMS: https://geoserver.myclimateservice.eu/geoserver/clarity/ows?service=WMS&version=1.3.0&request=GetCapabilities
   
 ## Datasets referring to European wide hazard indexes and population exposure:
