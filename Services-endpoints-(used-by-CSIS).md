@@ -9,14 +9,14 @@ The following are the currently available service endpoints that typically the C
 # Metadata Catalogue (CKAN):
   * https://ckan.myclimateservice.eu
 
-# Geoserver instances
-## ATOS (hosts datasets referring to European land use and cities): 
-    * WFS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WFS
-    * WMS: http://services.clarity-h2020.eu:8080/geoserver/clarity/ows?service=WMS
+# Geoserver instances (ATOS)
+## Datasets referring to European land use and cities: 
+    * WFS: https://geoserver.myclimateservice.eu/geoserver/clarity/owsservice=WFS&version=2.0.1&request=GetCapabilities
+    * WMS: https://geoserver.myclimateservice.eu/geoserver/clarity/ows?service=WMS&version=1.3.0&request=GetCapabilities
   
-## Meteogrid (hosts datasets referring to European wide hazard indexes and population exposure)
-    * WCS: https://clarity.meteogrid.com/geoserver/ows?service=WCS&version=2.0.1&request=GetCapabilities
-    * WMS: https://clarity.meteogrid.com/geoserver/ows?service=wms&version=1.3.0&request=GetCapabilities
+## Datasets referring to European wide hazard indexes and population exposure:
+    * WCS: https://geoserver.myclimateservice.eu/geoserver/europe/ows?service=WCS&version=2.0.1&request=GetCapabilities
+    * WMS: https://geoserver.myclimateservice.eu/geoserver/europe/ows?service=WMS&version=1.3.0&request=GetCapabilities
 
 # Hazard Index Lookup Service
   * REST API (Meteogrid legacy service): https://clarity.meteogrid.com/api/
