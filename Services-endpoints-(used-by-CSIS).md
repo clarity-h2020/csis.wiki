@@ -65,7 +65,14 @@ https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2974
 >     styles=T_TMRT for Mean Radiant Temperature
 >     styles=T_UTCI for UTCI Temperature
 
->     The color schemas (STYLE colors) are currently fixed but not optimized !!!!
+>     The color schemas (STYLE colors) are currently fixed but not optimized !!
+
+## [Local Effects for pluvial flood] - displays propability of flood events for each Scenario, Time period, typical Events and for each Adaptation Project:
+
+The logic is the same as in the case of Local Effects for Heatwaves. 
+Replace only the featurename view.2974  by view.3136.
+
+For WMS service the supported styles are:   !!!TBS!!
 
 ## [Impact Calculation Service (Mortality)](https://github.com/clarity-h2020/emikat/issues/9) for each Scenario, Time period, typical Events and for each Adaptation Project:
 
