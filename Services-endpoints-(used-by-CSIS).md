@@ -93,4 +93,10 @@ For WMS service the supported styles are:   !!!TBS!!
 
 >     The color schemas (STYLE colors) are currently fixed but not optimized !!!!
 
+## [Impact Calculation Service (Pluvial Flood)] for each Scenario, Time period, typical Events and for each Adaptation Project:
 
+The logic is the same as in the case of Impact Calculation Service (Mortality).
+
+Replace only the featurename view.2975  by view.3135.
+
+For WMS service the supported styles are:   !!!TBS!!
