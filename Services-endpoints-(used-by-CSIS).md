@@ -112,19 +112,19 @@ For WMS service the supported styles are:   !!!TBS!!
 >     EMISSIONS_SCENARIO='Baseline' ... (Alternatives are: 'rcp26', 'rcp45' and 'rcp85')
 >     EVENT_FREQUENCY='Rare' ... (Alternatives are: 'Occassional' or 'Frequent')
 
-The following columns will be returned:
-    "STUDY_VARIANT",
-    "TIME_PERIOD",
-    "EMISSIONS_SCENARIO",
-    "EVENT_FREQUENCY",
-    "SZM_SZENARIO_REF",
-    "HW_EXPOSEDQUANTITY",
-    "HW_DAMAGEQUANTITY",
-    "HW_DISCOMFORT_LEVEL",
-    "HW_HEAT_WAVE_IMPACT",
-    "COST_DEVELOPMENT",
-    "COST_MAINTENANCE",
-    "COST_RETROFITTING",
-    "PF_FLOOD_IMPACT_EURO",
-    "PF_DAMAGEPROBABILITY",
-    "PF_DAMAGE_CLASS"
+ The following columns will be returned:
+`    "STUDY_VARIANT",`
+    `"TIME_PERIOD",`
+    `"EMISSIONS_SCENARIO",`
+    `"EVENT_FREQUENCY",`
+    `"SZM_SZENARIO_REF",`
+    `"HW_EXPOSEDQUANTITY",`
+    `"HW_DAMAGEQUANTITY",`
+    `"HW_DISCOMFORT_LEVEL",`
+    `"HW_HEAT_WAVE_IMPACT",`
+    `"COST_DEVELOPMENT",`
+    `"COST_MAINTENANCE",`
+    `"COST_RETROFITTING",`
+    `"PF_FLOOD_IMPACT_EURO",`
+    `"PF_DAMAGEPROBABILITY",`
+    `"PF_DAMAGE_CLASS"`
