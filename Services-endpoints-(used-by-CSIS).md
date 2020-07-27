@@ -100,3 +100,31 @@ The logic is the same as in the case of Impact Calculation Service (Mortality).
 Replace only the featurename view.2975  by view.3135.
 
 For WMS service the supported styles are:   !!!TBS!!
+
+## [Aggregated impact for all event types] for each Scenario, Time period, typical Events and for each Adaptation Project:
+
+  * EMIKAT REST: (replace ${emikat_id} by 2846 for testing) https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2994/table/data?rownum=1000&filter=STUDY_VARIANT%3D’${study_variant}’&filter=TIME_PERIOD%3D’${time_period}’&filter=EMISSIONS_SCENARIO%3D’${emissions_scenario}’&filter=EVENT_FREQUENCY%3D’${event_frequency}’&filter=SZ_ID%3D${emikat_id}
+  * or CSV: https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.2994/table/csv?rownum=1000&filter=STUDY_VARIANT%3D’${study_variant}’&filter=TIME_PERIOD%3D’${time_period}’&filter=EMISSIONS_SCENARIO%3D’${emissions_scenario}’&filter=EVENT_FREQUENCY%3D’${event_frequency}’&filter=SZ_ID%3D${emikat_id}
+
+  * In these links you can adapt the following parameters:
+>     STUDY_VARIANT=BASELINE ... (for future selection of an alternative ADAPTATION variants)
+>     TIME_PERIOD='Baseline' ... (Alternatives are: '20110101-20401231', '20410101-20701231' and '20710101-21001231')
+>     EMISSIONS_SCENARIO='Baseline' ... (Alternatives are: 'rcp26', 'rcp45' and 'rcp85')
+>     EVENT_FREQUENCY='Rare' ... (Alternatives are: 'Occassional' or 'Frequent')
+
+The following columns will be returned:
+    "STUDY_VARIANT",
+    "TIME_PERIOD",
+    "EMISSIONS_SCENARIO",
+    "EVENT_FREQUENCY",
+    "SZM_SZENARIO_REF",
+    "HW_EXPOSEDQUANTITY",
+    "HW_DAMAGEQUANTITY",
+    "HW_DISCOMFORT_LEVEL",
+    "HW_HEAT_WAVE_IMPACT",
+    "COST_DEVELOPMENT",
+    "COST_MAINTENANCE",
+    "COST_RETROFITTING",
+    "PF_FLOOD_IMPACT_EURO",
+    "PF_DAMAGEPROBABILITY",
+    "PF_DAMAGE_CLASS"
