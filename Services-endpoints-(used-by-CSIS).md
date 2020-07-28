@@ -96,11 +96,11 @@ https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.3154
 
 >     SZ_ID has to be set to the current ${emikat_id}
 
->     styles=HW_T_A for Apparent temperature
+>     styles=HW_T_A for Apparent temperature 
 >     styles=HW_T_TMRT for Mean Radiant Temperature
 >     styles=HW_T_UTCI for UTCI Temperature
 >     styles=HW_DISCOMFORT_LEVEL for discomfort level (1..5)
->     styles=PF_PROP for flood propability (0..200)
+>     styles=PF_PROP for flood propability (0..100)
 
 
 ## [Impact Calculation Service (Mortality)](https://github.com/clarity-h2020/emikat/issues/9) for each Scenario, Time period, typical Events and for each Adaptation Project:
