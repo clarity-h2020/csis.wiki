@@ -141,7 +141,7 @@ https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.3154
 
 >     styles=HW_EXPOSEDQUANTITY for number of exposed persons
 >     styles=HW_DAMAGEPROBABILITY for damage propability
->     styles=HW_DAMAGEQUANITITY for the number of affected persons
+>     styles=HW_DAMAGEQUANTITY for the number of affected persons
 >     styles=HW_DISCOMFORT_LEVEL for discomfort level (1..5)
 >     styles=HW_POPULATION_DENSITY_CLASS for population density class (1..5)
 >     styles=HW_HEAT_WAVE_IMPACT for heat wave impact (1..25)
