@@ -140,7 +140,7 @@ https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.3154
 >     SZ_ID=2846 has to be set to the current $emikatID
 
 >     styles=HW_EXPOSEDQUANTITY for number of exposed persons
->     styles=HW_DAMAGEPROBABILITY for damage propability
+>     styles=HW_DAMAGEPROBABILITY for damage probability
 >     styles=HW_DAMAGEQUANTITY for the number of affected persons
 >     styles=HW_DISCOMFORT_LEVEL for discomfort level (1..5)
 >     styles=HW_POPULATION_DENSITY_CLASS for population density class (1..5)
@@ -148,7 +148,7 @@ https://service.emikat.at/EmiKatTst/api/scenarios/${emikat_id}/feature/view.3154
 >     styles=AO_COST_DEVELOPMENT for the adaptation cost for development in €
 >     styles=AO_COST_MAINTENANCE for the adaptation cost for maintenance in €
 >     styles=AO_COST_RETROFITTING for the adaptation cost for retrofitting in €
->     styles=PF_DAMAGEPROPABILITY for flood damage propability
+>     styles=PF_DAMAGEPROBABILITY for flood damage probability
 >     styles=PF_DAMAGE_CLASS for flood damage class
 >     styles=PF_FLOOD_IMPACT_EURO for the flood impacts in Euro
 
